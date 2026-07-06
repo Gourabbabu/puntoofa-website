@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puntoofa | The Ultimate Minecraft Experience</title>
+    <meta name="description" content="Join Puntoofa, the ultimate Minecraft experience. Discover our community, check out our videos, and get in touch!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Dynamic Glow Element (tracks mouse) -->
+    <div id="cursor-glow"></div>
+    <div id="cursor-particles"></div>
+
+    <nav class="navbar glass">
+        <div class="nav-container">
+            <a href="#" class="brand">Puntoofa</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#youtube">YouTube</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="https://discord.gg/8dWCkEW9wJ" target="_blank" class="btn-small glow-button dynamic-discord-link">Join Discord</a></li>
+            </ul>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content glass-dark">
+            <h1 class="hero-title">Welcome to <span class="pink-text">Puntoofa</span></h1>
+            <p id="dynamic-hero-text" class="hero-subtitle">I am an Australian Minecraft Content Creator, welcome to my website. My videos are a combo of fun, exciting and wholesome minecraft gaming content.</p>
+            <div class="hero-buttons">
+                <a href="https://discord.gg/8dWCkEW9wJ" target="_blank" class="btn glow-button primary dynamic-discord-link">Start Playing <i class="fas fa-gamepad"></i></a>
+                <a href="#about" class="btn glow-button secondary">Learn More <i class="fas fa-arrow-down"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="section-container">
+            <h2 class="section-title">About <span class="pink-text">Me</span></h2>
+            <div class="about-grid">
+                <div class="about-card glass glow-card">
+                    <div class="card-icon"><i class="fas fa-cube"></i></div>
+                    <h3>Minecraft Adventures</h3>
+                    <p>Join me as I explore, build, and survive in the wonderful world of Minecraft. Expect epic builds and lots of laughs!</p>
+                </div>
+                <div class="about-card glass glow-card">
+                    <div class="card-icon"><i class="fas fa-users"></i></div>
+                    <h3>Wholesome Community</h3>
+                    <p>Be part of an active, welcoming community. Let's hang out, make friends, and enjoy positive gaming moments together.</p>
+                </div>
+                <div class="about-card glass glow-card">
+                    <div class="card-icon"><i class="fas fa-gamepad"></i></div>
+                    <h3>Fun & Exciting</h3>
+                    <p>My videos are a combination of fun challenges, exciting gameplay, and wholesome vibes that everyone can enjoy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="youtube" class="section dark-section">
+        <div class="section-container">
+            <h2 class="section-title">Latest on <span class="pink-text">YouTube</span></h2>
+            <div class="youtube-content glass-dark glow-card">
+                <div class="yt-info">
+                    <h3>Subscribe to Puntoofa</h3>
+                    <p>Catch the latest highlights, tutorials, and epic moments on our channel!</p>
+                    <a id="dynamic-yt-channel" href="https://www.youtube.com/@puntoofa" target="_blank" class="btn glow-button primary yt-btn">Watch Now <i class="fab fa-youtube"></i></a>
+                </div>
+                <div class="yt-video">
+                    <iframe id="dynamic-yt-embed" width="100%" height="300" src="https://www.youtube.com/embed/D6AmC9OseS0?si=UDkcCwHrWPhX3RPY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="border-radius: 8px; border: 2px solid var(--pink-dark); box-shadow: 0 0 20px rgba(255, 105, 180, 0.3);"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="section-container">
+            <h2 class="section-title">Get in <span class="pink-text">Touch</span></h2>
+            <div class="social-grid">
+                <a id="dynamic-discord-link-main" href="https://discord.gg/8dWCkEW9wJ" target="_blank" class="social-card glass glow-card discord dynamic-discord-link">
+                    <i class="fab fa-discord"></i>
+                    <span>Discord</span>
+                </a>
+                <a id="dynamic-instagram-link" href="https://www.instagram.com/puntoofa" target="_blank" class="social-card glass glow-card instagram">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+                <a id="dynamic-twitch-link" href="https://www.twitch.tv/puntoofa" target="_blank" class="social-card glass glow-card twitch">
+                    <i class="fab fa-twitch"></i>
+                    <span>Twitch</span>
+                </a>
+                <a id="dynamic-tiktok-link" href="https://www.tiktok.com/@puntoofa" target="_blank" class="social-card glass glow-card tiktok">
+                    <i class="fab fa-tiktok"></i>
+                    <span>TikTok</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Puntoofa. All rights reserved. Not an official Minecraft product.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
