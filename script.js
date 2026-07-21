@@ -125,6 +125,16 @@ document.addEventListener('DOMContentLoaded', () => {
                 const tiktokLink = document.getElementById('dynamic-tiktok-link');
                 if (tiktokLink) tiktokLink.href = data.socialLinks.tiktok;
             }
+            if (data.merch) {
+                const merchTitle = document.getElementById('dynamic-merch-title');
+                if (merchTitle) merchTitle.textContent = data.merch.title;
+                
+                const merchDesc = document.getElementById('dynamic-merch-desc');
+                if (merchDesc) merchDesc.textContent = data.merch.description;
+                
+                const merchLink = document.getElementById('dynamic-merch-link');
+                if (merchLink) merchLink.href = data.merch.storeUrl;
+            }
         })
         .catch(error => console.error('Error fetching dynamic content:', error));
 });

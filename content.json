@@ -7,5 +7,10 @@
     "twitch": "https://www.twitch.tv/puntoofa",
     "tiktok": "https://www.tiktok.com/@puntoofa",
     "youtubeChannel": "https://www.youtube.com/@puntoofa"
+  },
+  "merch": {
+    "title": "Support the Channel!",
+    "description": "Check out my official merchandise. Hoodies, t-shirts, and more!",
+    "storeUrl": "https://puntoofa.myshopify.com/"
   }
 }
